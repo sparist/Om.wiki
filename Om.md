@@ -1,0 +1,1 @@
+Om is in the process of being rewritten from the ground up for 0.2.0. More information to follow later.
